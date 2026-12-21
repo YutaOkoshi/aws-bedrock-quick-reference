@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-10-06T08:02:50.232Z",
+  "generatedAt": "2026-12-21T00:01:30.196Z",
   "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/toc-contents.json",
-  "cards": 134,
-  "cardsWithFeatures": 118,
+  "cards": 151,
+  "cardsWithFeatures": 136,
   "failedCards": 0,
   "features": {
     "streaming": {
@@ -87,7 +87,7 @@
     },
     "invocationLogs": {
       "label": "Invocation logs",
-      "docs": "model-invocation-logging.html"
+      "docs": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-invocation-logging.html"
     },
     "projects": {
       "label": "Projects",
@@ -96,6 +96,82 @@
     "projectsDefaultOnly": {
       "label": "Projects (default project only)",
       "docs": "projects.html"
+    },
+    "unknown:abuse-detection-yes": {
+      "label": "Abuse detection — Yes",
+      "docs": null
+    },
+    "unknown:amazon-bedrock-guardrails": {
+      "label": "Amazon Bedrock Guardrails",
+      "docs": "guardrails.html"
+    },
+    "unknown:asynchronous-tool-calling-yes": {
+      "label": "Asynchronous tool calling — Yes",
+      "docs": null
+    },
+    "unknown:batch-inference": {
+      "label": "Batch inference",
+      "docs": "batch-inference.html"
+    },
+    "unknown:client-side-tool-use": {
+      "label": "Client-side tool use",
+      "docs": "https://docs.aws.amazon.com/bedrock/latest/userguide/tool-use.html"
+    },
+    "unknown:explicit-prompt-caching": {
+      "label": "Explicit prompt caching",
+      "docs": "prompt-caching.html"
+    },
+    "unknown:implicit-prompt-caching": {
+      "label": "Implicit prompt caching",
+      "docs": "prompt-caching.html"
+    },
+    "unknown:prompt-caching": {
+      "label": "Prompt caching",
+      "docs": "prompt-caching.html"
+    },
+    "unknown:reasoning-summaries": {
+      "label": "Reasoning Summaries",
+      "docs": "https://developers.openai.com/api/docs/guides/reasoning#reasoning-summaries"
+    },
+    "unknown:reasoning-summaries-responses-api-yes": {
+      "label": "Reasoning Summaries (Responses API) — Yes",
+      "docs": null
+    },
+    "unknown:reasoning-summaries-responses-converse-and-conversestream-apis-yes": {
+      "label": "Reasoning Summaries (Responses, Converse, and ConverseStream APIs) — Yes",
+      "docs": null
+    },
+    "unknown:response-streaming-yes": {
+      "label": "Response streaming — Yes",
+      "docs": null
+    },
+    "unknown:structured-outputs-yes": {
+      "label": "Structured outputs — Yes",
+      "docs": null
+    },
+    "unknown:summarized-reasoning-yes": {
+      "label": "Summarized reasoning — Yes",
+      "docs": null
+    },
+    "unknown:system-prompts-yes": {
+      "label": "System prompts — Yes",
+      "docs": null
+    },
+    "unknown:tool-use-function-calling-yes": {
+      "label": "Tool use (function calling) — Yes",
+      "docs": null
+    },
+    "unknown:watermarking": {
+      "label": "Watermarking",
+      "docs": "watermarking.html"
+    },
+    "unknown:web-search": {
+      "label": "Web Search",
+      "docs": "web-search.html"
+    },
+    "unknown:web-search-server-side-tool": {
+      "label": "Web-search (server-side tool)",
+      "docs": "https://docs.aws.amazon.com/bedrock/latest/userguide/web-search.html"
     }
   },
   "defaultColumns": [
@@ -121,7 +197,26 @@
     "applicationInferenceProfiles",
     "invocationLogs",
     "projects",
-    "projectsDefaultOnly"
+    "projectsDefaultOnly",
+    "unknown:abuse-detection-yes",
+    "unknown:amazon-bedrock-guardrails",
+    "unknown:asynchronous-tool-calling-yes",
+    "unknown:batch-inference",
+    "unknown:client-side-tool-use",
+    "unknown:explicit-prompt-caching",
+    "unknown:implicit-prompt-caching",
+    "unknown:prompt-caching",
+    "unknown:reasoning-summaries",
+    "unknown:reasoning-summaries-responses-api-yes",
+    "unknown:reasoning-summaries-responses-converse-and-conversestream-apis-yes",
+    "unknown:response-streaming-yes",
+    "unknown:structured-outputs-yes",
+    "unknown:summarized-reasoning-yes",
+    "unknown:system-prompts-yes",
+    "unknown:tool-use-function-calling-yes",
+    "unknown:watermarking",
+    "unknown:web-search",
+    "unknown:web-search-server-side-tool"
   ],
   "byModel": {
     "ai21.jamba-1-5-large-v1:0": {
@@ -130,7 +225,8 @@
         "streaming": true,
         "structuredOutputs": false,
         "clientToolCalling": true,
-        "guardrails": true
+        "guardrails": true,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": null,
@@ -152,7 +248,8 @@
         "promptManagement": false,
         "promptOptimization": true,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": {
@@ -183,7 +280,8 @@
         "promptManagement": false,
         "promptOptimization": true,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": {
@@ -230,7 +328,8 @@
         "promptManagement": false,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": true
       },
       "mantle": null,
       "promptCaching": null,
@@ -243,7 +342,8 @@
         "explicitPromptCaching": true,
         "structuredOutputs": false,
         "clientToolCalling": true,
-        "guardrails": true
+        "guardrails": true,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": {
@@ -265,7 +365,8 @@
         "explicitPromptCaching": true,
         "structuredOutputs": false,
         "clientToolCalling": true,
-        "guardrails": true
+        "guardrails": true,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": {
@@ -287,7 +388,8 @@
         "explicitPromptCaching": true,
         "structuredOutputs": false,
         "clientToolCalling": true,
-        "guardrails": true
+        "guardrails": true,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": {
@@ -309,7 +411,8 @@
         "explicitPromptCaching": true,
         "structuredOutputs": false,
         "clientToolCalling": true,
-        "guardrails": true
+        "guardrails": true,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": {
@@ -331,7 +434,8 @@
         "explicitPromptCaching": true,
         "structuredOutputs": false,
         "clientToolCalling": true,
-        "guardrails": true
+        "guardrails": true,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": {
@@ -353,7 +457,8 @@
         "explicitPromptCaching": true,
         "structuredOutputs": false,
         "clientToolCalling": true,
-        "guardrails": true
+        "guardrails": true,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": {
@@ -384,7 +489,8 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": true,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": {
@@ -415,7 +521,8 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": true,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": {
@@ -446,7 +553,8 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": true,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": {
@@ -464,10 +572,41 @@
     "anthropic.claude-fable-5": {
       "card": "model-card-anthropic-claude-fable-5.html",
       "runtime": {
-        "explicitPromptCaching": true
+        "streaming": true,
+        "implicitPromptCaching": false,
+        "explicitPromptCaching": true,
+        "structuredOutputs": true,
+        "serverToolCalling": true,
+        "computerUse": true,
+        "countTokens": false,
+        "guardrails": true,
+        "abuseDetection": true,
+        "knowledgeBase": true,
+        "agents": true,
+        "flows": true,
+        "promptManagement": true,
+        "promptOptimization": true,
+        "promptRouting": false,
+        "modelEvaluation": true,
+        "unknown:watermarking": true
       },
       "mantle": {
-        "explicitPromptCaching": true
+        "streaming": true,
+        "implicitPromptCaching": false,
+        "explicitPromptCaching": true,
+        "structuredOutputs": true,
+        "serverToolCalling": true,
+        "countTokens": true,
+        "guardrails": false,
+        "abuseDetection": true,
+        "knowledgeBase": false,
+        "agents": false,
+        "flows": false,
+        "promptManagement": false,
+        "promptOptimization": false,
+        "promptRouting": false,
+        "modelEvaluation": false,
+        "unknown:watermarking": true
       },
       "promptCaching": {
         "explicit": true,
@@ -480,12 +619,53 @@
           "mantle"
         ]
       },
-      "computerUse": null
+      "computerUse": [
+        {
+          "toolType": "computer_20251124",
+          "betaHeader": "computer-use-2025-11-24"
+        }
+      ]
     },
     "anthropic.claude-fable-5-1": {
       "card": "model-card-anthropic-claude-fable-5-1.html",
-      "runtime": {},
-      "mantle": {},
+      "runtime": {
+        "streaming": true,
+        "implicitPromptCaching": false,
+        "structuredOutputs": true,
+        "clientToolCalling": true,
+        "serverToolCalling": true,
+        "computerUse": true,
+        "countTokens": false,
+        "guardrails": true,
+        "abuseDetection": true,
+        "knowledgeBase": true,
+        "agents": true,
+        "flows": true,
+        "promptManagement": true,
+        "promptOptimization": true,
+        "promptRouting": false,
+        "modelEvaluation": true,
+        "unknown:prompt-caching": true,
+        "unknown:watermarking": true
+      },
+      "mantle": {
+        "streaming": true,
+        "implicitPromptCaching": false,
+        "structuredOutputs": true,
+        "serverToolCalling": true,
+        "countTokens": true,
+        "guardrails": false,
+        "abuseDetection": true,
+        "knowledgeBase": false,
+        "agents": false,
+        "flows": false,
+        "promptManagement": false,
+        "promptOptimization": false,
+        "promptRouting": false,
+        "modelEvaluation": false,
+        "unknown:prompt-caching": true,
+        "unknown:watermarking": true
+      },
       "promptCaching": {
         "explicit": null,
         "minTokens": "512",
@@ -497,14 +677,22 @@
           "mantle"
         ]
       },
-      "computerUse": null
+      "computerUse": [
+        {
+          "toolType": "computer_20251124",
+          "betaHeader": "computer-use-2025-11-24"
+        }
+      ]
     },
     "anthropic.claude-haiku-4-5-20251001-v1:0": {
       "card": "model-card-anthropic-claude-haiku-4-5.html",
       "runtime": {
         "streaming": true,
+        "implicitPromptCaching": false,
+        "explicitPromptCaching": true,
         "structuredOutputs": true,
         "clientToolCalling": true,
+        "serverToolCalling": true,
         "computerUse": true,
         "countTokens": true,
         "guardrails": true,
@@ -515,11 +703,13 @@
         "promptManagement": true,
         "promptOptimization": true,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": true
       },
       "mantle": {
         "streaming": true,
-        "structuredOutputs": false,
+        "structuredOutputs": true,
+        "serverToolCalling": true,
         "computerUse": true,
         "countTokens": true,
         "guardrails": false,
@@ -530,7 +720,8 @@
         "promptManagement": false,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": true
       },
       "promptCaching": {
         "explicit": true,
@@ -551,6 +742,7 @@
       "card": "model-card-anthropic-claude-opus-4-1.html",
       "runtime": {
         "streaming": true,
+        "implicitPromptCaching": false,
         "explicitPromptCaching": true,
         "computerUse": true,
         "countTokens": true,
@@ -562,7 +754,8 @@
         "promptManagement": false,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": {
@@ -586,8 +779,10 @@
       "card": "model-card-anthropic-claude-opus-4-5.html",
       "runtime": {
         "streaming": true,
+        "implicitPromptCaching": false,
         "explicitPromptCaching": true,
         "structuredOutputs": true,
+        "serverToolCalling": true,
         "computerUse": true,
         "countTokens": true,
         "guardrails": true,
@@ -598,7 +793,8 @@
         "promptManagement": true,
         "promptOptimization": true,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": true
       },
       "mantle": null,
       "promptCaching": {
@@ -626,8 +822,10 @@
       "card": "model-card-anthropic-claude-opus-4-6.html",
       "runtime": {
         "streaming": true,
+        "implicitPromptCaching": false,
         "explicitPromptCaching": true,
         "structuredOutputs": true,
+        "serverToolCalling": true,
         "computerUse": true,
         "countTokens": true,
         "guardrails": true,
@@ -638,7 +836,8 @@
         "promptManagement": true,
         "promptOptimization": true,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": true
       },
       "mantle": null,
       "promptCaching": {
@@ -662,9 +861,10 @@
       "card": "model-card-anthropic-claude-opus-4-7.html",
       "runtime": {
         "streaming": true,
-        "implicitPromptCaching": true,
+        "implicitPromptCaching": false,
         "explicitPromptCaching": true,
-        "structuredOutputs": false,
+        "structuredOutputs": true,
+        "serverToolCalling": true,
         "computerUse": true,
         "countTokens": false,
         "guardrails": true,
@@ -675,13 +875,15 @@
         "promptManagement": true,
         "promptOptimization": true,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": true
       },
       "mantle": {
         "streaming": true,
-        "implicitPromptCaching": true,
+        "implicitPromptCaching": false,
         "explicitPromptCaching": true,
-        "structuredOutputs": false,
+        "structuredOutputs": true,
+        "serverToolCalling": true,
         "computerUse": true,
         "countTokens": true,
         "guardrails": false,
@@ -692,7 +894,8 @@
         "promptManagement": false,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": true
       },
       "promptCaching": {
         "explicit": true,
@@ -716,9 +919,10 @@
       "card": "model-card-anthropic-claude-opus-4-8.html",
       "runtime": {
         "streaming": true,
-        "implicitPromptCaching": true,
+        "implicitPromptCaching": false,
         "explicitPromptCaching": true,
-        "structuredOutputs": false,
+        "structuredOutputs": true,
+        "serverToolCalling": true,
         "computerUse": true,
         "countTokens": false,
         "guardrails": true,
@@ -729,13 +933,15 @@
         "promptManagement": true,
         "promptOptimization": true,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": true
       },
       "mantle": {
         "streaming": true,
-        "implicitPromptCaching": true,
+        "implicitPromptCaching": false,
         "explicitPromptCaching": true,
-        "structuredOutputs": false,
+        "structuredOutputs": true,
+        "serverToolCalling": true,
         "computerUse": true,
         "countTokens": true,
         "guardrails": false,
@@ -746,7 +952,8 @@
         "promptManagement": false,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": true
       },
       "promptCaching": {
         "explicit": true,
@@ -770,9 +977,10 @@
       "card": "model-card-anthropic-claude-opus-5.html",
       "runtime": {
         "streaming": true,
-        "implicitPromptCaching": true,
+        "implicitPromptCaching": false,
         "explicitPromptCaching": true,
-        "structuredOutputs": false,
+        "structuredOutputs": true,
+        "serverToolCalling": true,
         "computerUse": true,
         "countTokens": false,
         "guardrails": true,
@@ -783,13 +991,15 @@
         "promptManagement": true,
         "promptOptimization": true,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": true
       },
       "mantle": {
         "streaming": true,
-        "implicitPromptCaching": true,
+        "implicitPromptCaching": false,
         "explicitPromptCaching": true,
-        "structuredOutputs": false,
+        "structuredOutputs": true,
+        "serverToolCalling": true,
         "computerUse": true,
         "countTokens": true,
         "guardrails": false,
@@ -800,7 +1010,8 @@
         "promptManagement": false,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": true
       },
       "promptCaching": {
         "explicit": true,
@@ -824,6 +1035,7 @@
       "card": "model-card-anthropic-claude-sonnet-4.html",
       "runtime": {
         "streaming": true,
+        "implicitPromptCaching": false,
         "explicitPromptCaching": true,
         "clientToolCalling": true,
         "countTokens": true,
@@ -854,6 +1066,7 @@
       "card": "model-card-anthropic-claude-sonnet-4.html",
       "runtime": {
         "streaming": true,
+        "implicitPromptCaching": false,
         "explicitPromptCaching": true,
         "clientToolCalling": true,
         "countTokens": true,
@@ -884,6 +1097,7 @@
       "card": "model-card-anthropic-claude-sonnet-4.html",
       "runtime": {
         "streaming": true,
+        "implicitPromptCaching": false,
         "explicitPromptCaching": true,
         "clientToolCalling": true,
         "countTokens": true,
@@ -914,8 +1128,10 @@
       "card": "model-card-anthropic-claude-sonnet-4-5.html",
       "runtime": {
         "streaming": true,
+        "implicitPromptCaching": false,
         "explicitPromptCaching": true,
         "structuredOutputs": true,
+        "serverToolCalling": true,
         "computerUse": true,
         "countTokens": true,
         "guardrails": true,
@@ -926,7 +1142,8 @@
         "promptManagement": true,
         "promptOptimization": true,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": true
       },
       "mantle": null,
       "promptCaching": {
@@ -950,9 +1167,11 @@
       "card": "model-card-anthropic-claude-sonnet-4-6.html",
       "runtime": {
         "streaming": true,
+        "implicitPromptCaching": false,
         "explicitPromptCaching": true,
         "structuredOutputs": true,
         "clientToolCalling": true,
+        "serverToolCalling": true,
         "computerUse": true,
         "countTokens": true,
         "guardrails": true,
@@ -963,7 +1182,8 @@
         "promptManagement": true,
         "promptOptimization": true,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": true
       },
       "mantle": null,
       "promptCaching": {
@@ -987,9 +1207,10 @@
       "card": "model-card-anthropic-claude-sonnet-5.html",
       "runtime": {
         "streaming": true,
-        "implicitPromptCaching": true,
+        "implicitPromptCaching": false,
         "explicitPromptCaching": true,
-        "structuredOutputs": false,
+        "structuredOutputs": true,
+        "serverToolCalling": true,
         "computerUse": true,
         "countTokens": false,
         "guardrails": true,
@@ -1000,13 +1221,15 @@
         "promptManagement": true,
         "promptOptimization": true,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": true
       },
       "mantle": {
         "streaming": true,
-        "implicitPromptCaching": true,
+        "implicitPromptCaching": false,
         "explicitPromptCaching": true,
-        "structuredOutputs": false,
+        "structuredOutputs": true,
+        "serverToolCalling": true,
         "computerUse": true,
         "countTokens": true,
         "guardrails": false,
@@ -1017,7 +1240,8 @@
         "promptManagement": false,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": true
       },
       "promptCaching": {
         "explicit": true,
@@ -1069,7 +1293,8 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": null,
@@ -1090,12 +1315,14 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": false
       },
       "mantle": {
         "clientToolCalling": true,
         "serverToolCalling": false,
-        "projects": true
+        "projects": true,
+        "unknown:watermarking": false
       },
       "promptCaching": null,
       "computerUse": null
@@ -1114,12 +1341,14 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": false
       },
       "mantle": {
         "clientToolCalling": true,
         "serverToolCalling": false,
-        "projects": true
+        "projects": true,
+        "unknown:watermarking": false
       },
       "promptCaching": null,
       "computerUse": null
@@ -1138,12 +1367,14 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": false
       },
       "mantle": {
         "clientToolCalling": true,
         "serverToolCalling": false,
-        "projects": true
+        "projects": true,
+        "unknown:watermarking": false
       },
       "promptCaching": null,
       "computerUse": null
@@ -1162,10 +1393,12 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": false
       },
       "mantle": {
-        "clientToolCalling": true
+        "clientToolCalling": true,
+        "unknown:watermarking": false
       },
       "promptCaching": null,
       "computerUse": null
@@ -1183,12 +1416,14 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": false
       },
       "mantle": {
         "clientToolCalling": true,
         "serverToolCalling": false,
-        "projects": true
+        "projects": true,
+        "unknown:watermarking": false
       },
       "promptCaching": null,
       "computerUse": null
@@ -1208,7 +1443,8 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": null,
@@ -1229,7 +1465,8 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": null,
@@ -1250,7 +1487,8 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": null,
@@ -1271,7 +1509,8 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": null,
@@ -1291,7 +1530,8 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": null,
@@ -1311,7 +1551,8 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": null,
@@ -1330,7 +1571,8 @@
         "promptManagement": true,
         "promptOptimization": true,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": null,
@@ -1349,7 +1591,8 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": null,
@@ -1370,7 +1613,8 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": null,
@@ -1391,7 +1635,8 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": null,
@@ -1412,7 +1657,8 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": null,
@@ -1432,7 +1678,8 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": null,
@@ -1452,7 +1699,8 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": null,
@@ -1472,7 +1720,8 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": null,
@@ -1492,12 +1741,14 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": false
       },
       "mantle": {
         "clientToolCalling": true,
         "serverToolCalling": false,
-        "projects": true
+        "projects": true,
+        "unknown:watermarking": false
       },
       "promptCaching": null,
       "computerUse": null
@@ -1517,12 +1768,14 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": false
       },
       "mantle": {
         "clientToolCalling": true,
         "serverToolCalling": false,
-        "projects": true
+        "projects": true,
+        "unknown:watermarking": false
       },
       "promptCaching": null,
       "computerUse": null
@@ -1541,12 +1794,14 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": false
       },
       "mantle": {
         "clientToolCalling": true,
         "serverToolCalling": false,
-        "projects": true
+        "projects": true,
+        "unknown:watermarking": false
       },
       "promptCaching": null,
       "computerUse": null
@@ -1565,12 +1820,14 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": false
       },
       "mantle": {
         "clientToolCalling": true,
         "serverToolCalling": false,
-        "projects": true
+        "projects": true,
+        "unknown:watermarking": false
       },
       "promptCaching": null,
       "computerUse": null
@@ -1589,12 +1846,14 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": false
       },
       "mantle": {
         "clientToolCalling": true,
         "serverToolCalling": false,
-        "projects": true
+        "projects": true,
+        "unknown:watermarking": false
       },
       "promptCaching": null,
       "computerUse": null
@@ -1613,10 +1872,12 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": false
       },
       "mantle": {
-        "clientToolCalling": true
+        "clientToolCalling": true,
+        "unknown:watermarking": false
       },
       "promptCaching": null,
       "computerUse": null
@@ -1635,10 +1896,12 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": false
       },
       "mantle": {
-        "clientToolCalling": true
+        "clientToolCalling": true,
+        "unknown:watermarking": false
       },
       "promptCaching": null,
       "computerUse": null
@@ -1657,12 +1920,14 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": false
       },
       "mantle": {
         "clientToolCalling": true,
         "serverToolCalling": false,
-        "projects": true
+        "projects": true,
+        "unknown:watermarking": false
       },
       "promptCaching": null,
       "computerUse": null
@@ -1682,7 +1947,8 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": null,
@@ -1702,7 +1968,8 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": null,
@@ -1723,12 +1990,14 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": false
       },
       "mantle": {
         "clientToolCalling": true,
         "serverToolCalling": false,
-        "projects": true
+        "projects": true,
+        "unknown:watermarking": false
       },
       "promptCaching": null,
       "computerUse": null
@@ -1748,7 +2017,8 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": null,
@@ -1769,7 +2039,8 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": null,
@@ -1790,7 +2061,8 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": null,
@@ -1810,12 +2082,14 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": false
       },
       "mantle": {
         "clientToolCalling": true,
         "serverToolCalling": false,
-        "projects": true
+        "projects": true,
+        "unknown:watermarking": false
       },
       "promptCaching": null,
       "computerUse": null
@@ -1834,12 +2108,14 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": false
       },
       "mantle": {
         "clientToolCalling": true,
         "serverToolCalling": false,
-        "projects": true
+        "projects": true,
+        "unknown:watermarking": false
       },
       "promptCaching": null,
       "computerUse": null
@@ -1858,12 +2134,14 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": false
       },
       "mantle": {
         "clientToolCalling": true,
         "serverToolCalling": false,
-        "projects": true
+        "projects": true,
+        "unknown:watermarking": false
       },
       "promptCaching": null,
       "computerUse": null
@@ -1882,12 +2160,14 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": false
       },
       "mantle": {
         "clientToolCalling": true,
         "serverToolCalling": false,
-        "projects": true
+        "projects": true,
+        "unknown:watermarking": false
       },
       "promptCaching": null,
       "computerUse": null
@@ -1900,14 +2180,19 @@
         "explicitPromptCaching": true,
         "structuredOutputs": true,
         "clientToolCalling": true,
+        "reasoning": true,
+        "countTokens": false,
+        "guardrails": true,
         "knowledgeBase": false,
         "promptRouting": false,
-        "invocationLogs": true
+        "applicationInferenceProfiles": true,
+        "invocationLogs": true,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": {
         "explicit": true,
-        "minTokens": "1,024",
+        "minTokens": "256",
         "maxCheckpoints": null,
         "ttl": "At least 30 minutes",
         "fields": null,
@@ -1931,12 +2216,14 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": false
       },
       "mantle": {
         "clientToolCalling": true,
         "serverToolCalling": false,
-        "projects": true
+        "projects": true,
+        "unknown:watermarking": false
       },
       "promptCaching": null,
       "computerUse": null
@@ -1955,12 +2242,14 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": false
       },
       "mantle": {
         "clientToolCalling": true,
         "serverToolCalling": false,
-        "projects": true
+        "projects": true,
+        "unknown:watermarking": false
       },
       "promptCaching": null,
       "computerUse": null
@@ -1979,12 +2268,14 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": false
       },
       "mantle": {
         "clientToolCalling": true,
         "serverToolCalling": false,
-        "projects": true
+        "projects": true,
+        "unknown:watermarking": false
       },
       "promptCaching": null,
       "computerUse": null
@@ -2003,12 +2294,14 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": false
       },
       "mantle": {
         "clientToolCalling": true,
         "serverToolCalling": false,
-        "projects": true
+        "projects": true,
+        "unknown:watermarking": false
       },
       "promptCaching": null,
       "computerUse": null
@@ -2027,14 +2320,20 @@
         "promptRouting": false,
         "applicationInferenceProfiles": true,
         "invocationLogs": true,
-        "projectsDefaultOnly": true
+        "projectsDefaultOnly": true,
+        "unknown:reasoning-summaries": true,
+        "unknown:watermarking": true,
+        "unknown:web-search": true
       },
       "mantle": {
         "implicitPromptCaching": true,
         "explicitPromptCaching": true,
         "serverToolCalling": true,
         "applicationInferenceProfiles": false,
-        "projects": true
+        "projects": true,
+        "unknown:reasoning-summaries": true,
+        "unknown:watermarking": true,
+        "unknown:web-search": true
       },
       "promptCaching": null,
       "computerUse": null
@@ -2053,14 +2352,20 @@
         "promptRouting": false,
         "applicationInferenceProfiles": true,
         "invocationLogs": true,
-        "projectsDefaultOnly": true
+        "projectsDefaultOnly": true,
+        "unknown:reasoning-summaries": true,
+        "unknown:watermarking": true,
+        "unknown:web-search": true
       },
       "mantle": {
         "implicitPromptCaching": true,
         "explicitPromptCaching": true,
         "serverToolCalling": true,
         "applicationInferenceProfiles": false,
-        "projects": true
+        "projects": true,
+        "unknown:reasoning-summaries": true,
+        "unknown:watermarking": true,
+        "unknown:web-search": true
       },
       "promptCaching": null,
       "computerUse": null
@@ -2079,14 +2384,20 @@
         "promptRouting": false,
         "applicationInferenceProfiles": true,
         "invocationLogs": true,
-        "projectsDefaultOnly": true
+        "projectsDefaultOnly": true,
+        "unknown:reasoning-summaries": true,
+        "unknown:watermarking": true,
+        "unknown:web-search": true
       },
       "mantle": {
         "implicitPromptCaching": true,
         "explicitPromptCaching": true,
         "serverToolCalling": true,
         "applicationInferenceProfiles": false,
-        "projects": true
+        "projects": true,
+        "unknown:reasoning-summaries": true,
+        "unknown:watermarking": true,
+        "unknown:web-search": true
       },
       "promptCaching": null,
       "computerUse": null
@@ -2095,6 +2406,8 @@
       "card": "model-card-openai-gpt-6-astra.html",
       "runtime": {
         "streaming": true,
+        "implicitPromptCaching": true,
+        "explicitPromptCaching": true,
         "structuredOutputs": true,
         "serverToolCalling": false,
         "countTokens": false,
@@ -2103,14 +2416,21 @@
         "promptRouting": false,
         "applicationInferenceProfiles": true,
         "invocationLogs": true,
-        "projectsDefaultOnly": true
+        "projectsDefaultOnly": true,
+        "unknown:reasoning-summaries": true,
+        "unknown:watermarking": true,
+        "unknown:web-search": true
       },
       "mantle": {
         "implicitPromptCaching": true,
         "explicitPromptCaching": true,
+        "structuredOutputs": true,
         "serverToolCalling": true,
         "applicationInferenceProfiles": false,
-        "projects": true
+        "projects": true,
+        "unknown:reasoning-summaries": true,
+        "unknown:watermarking": true,
+        "unknown:web-search": true
       },
       "promptCaching": null,
       "computerUse": null
@@ -2119,7 +2439,6 @@
       "card": "model-card-openai-gpt-oss-120b.html",
       "runtime": {
         "streaming": true,
-        "structuredOutputs": true,
         "countTokens": false,
         "guardrails": true,
         "abuseDetection": false,
@@ -2129,12 +2448,14 @@
         "promptManagement": false,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": false
       },
       "mantle": {
         "clientToolCalling": true,
         "serverToolCalling": true,
-        "projects": true
+        "projects": true,
+        "unknown:watermarking": false
       },
       "promptCaching": null,
       "computerUse": null
@@ -2153,12 +2474,14 @@
         "promptManagement": false,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": false
       },
       "mantle": {
         "clientToolCalling": true,
         "serverToolCalling": true,
-        "projects": true
+        "projects": true,
+        "unknown:watermarking": false
       },
       "promptCaching": null,
       "computerUse": null
@@ -2177,12 +2500,14 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": false
       },
       "mantle": {
         "clientToolCalling": true,
         "serverToolCalling": true,
-        "projects": true
+        "projects": true,
+        "unknown:watermarking": false
       },
       "promptCaching": null,
       "computerUse": null
@@ -2201,12 +2526,14 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": false
       },
       "mantle": {
         "clientToolCalling": true,
         "serverToolCalling": true,
-        "projects": true
+        "projects": true,
+        "unknown:watermarking": false
       },
       "promptCaching": null,
       "computerUse": null
@@ -2226,12 +2553,14 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": false
       },
       "mantle": {
         "clientToolCalling": true,
         "serverToolCalling": false,
-        "projects": true
+        "projects": true,
+        "unknown:watermarking": false
       },
       "promptCaching": null,
       "computerUse": null
@@ -2250,12 +2579,14 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": false
       },
       "mantle": {
         "clientToolCalling": true,
         "serverToolCalling": false,
-        "projects": true
+        "projects": true,
+        "unknown:watermarking": false
       },
       "promptCaching": null,
       "computerUse": null
@@ -2274,12 +2605,14 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": false
       },
       "mantle": {
         "clientToolCalling": true,
         "serverToolCalling": false,
-        "projects": true
+        "projects": true,
+        "unknown:watermarking": false
       },
       "promptCaching": null,
       "computerUse": null
@@ -2299,12 +2632,14 @@
         "promptManagement": false,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": false
       },
       "mantle": {
         "clientToolCalling": true,
         "serverToolCalling": false,
-        "projects": true
+        "projects": true,
+        "unknown:watermarking": false
       },
       "promptCaching": null,
       "computerUse": null
@@ -2323,12 +2658,14 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": false
       },
       "mantle": {
         "clientToolCalling": true,
         "serverToolCalling": false,
-        "projects": true
+        "projects": true,
+        "unknown:watermarking": false
       },
       "promptCaching": null,
       "computerUse": null
@@ -2347,12 +2684,14 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": false
       },
       "mantle": {
         "clientToolCalling": true,
         "serverToolCalling": false,
-        "projects": true
+        "projects": true,
+        "unknown:watermarking": false
       },
       "promptCaching": null,
       "computerUse": null
@@ -2371,13 +2710,35 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": false
       },
       "mantle": {
         "clientToolCalling": true,
         "serverToolCalling": false,
-        "projects": true
+        "projects": true,
+        "unknown:watermarking": false
       },
+      "promptCaching": null,
+      "computerUse": null
+    },
+    "stability.sd3-5-large-v1:0": {
+      "card": "model-card-stability-ai-stable-diffusion-3-5-large.html",
+      "runtime": {
+        "streaming": false,
+        "countTokens": false,
+        "guardrails": true,
+        "abuseDetection": true,
+        "knowledgeBase": false,
+        "agents": false,
+        "flows": false,
+        "promptManagement": false,
+        "promptOptimization": false,
+        "promptRouting": false,
+        "modelEvaluation": false,
+        "unknown:watermarking": false
+      },
+      "mantle": null,
       "promptCaching": null,
       "computerUse": null
     },
@@ -2394,7 +2755,8 @@
         "promptManagement": false,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": null,
@@ -2413,7 +2775,8 @@
         "promptManagement": false,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": null,
@@ -2432,7 +2795,8 @@
         "promptManagement": false,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": null,
@@ -2451,7 +2815,8 @@
         "promptManagement": false,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": null,
@@ -2470,7 +2835,28 @@
         "promptManagement": false,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": false
+      },
+      "mantle": null,
+      "promptCaching": null,
+      "computerUse": null
+    },
+    "stability.stable-image-core-v1:1": {
+      "card": "model-card-stability-ai-stable-image-core-1-0.html",
+      "runtime": {
+        "streaming": false,
+        "countTokens": false,
+        "guardrails": true,
+        "abuseDetection": true,
+        "knowledgeBase": false,
+        "agents": false,
+        "flows": false,
+        "promptManagement": false,
+        "promptOptimization": false,
+        "promptRouting": false,
+        "modelEvaluation": false,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": null,
@@ -2489,7 +2875,8 @@
         "promptManagement": false,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": null,
@@ -2508,7 +2895,8 @@
         "promptManagement": false,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": null,
@@ -2527,7 +2915,8 @@
         "promptManagement": false,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": null,
@@ -2546,7 +2935,8 @@
         "promptManagement": false,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": null,
@@ -2565,7 +2955,8 @@
         "promptManagement": false,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": null,
@@ -2584,7 +2975,28 @@
         "promptManagement": false,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": false
+      },
+      "mantle": null,
+      "promptCaching": null,
+      "computerUse": null
+    },
+    "stability.stable-image-ultra-v1:1": {
+      "card": "model-card-stability-ai-stable-image-ultra-1-0.html",
+      "runtime": {
+        "streaming": false,
+        "countTokens": false,
+        "guardrails": true,
+        "abuseDetection": true,
+        "knowledgeBase": false,
+        "agents": false,
+        "flows": false,
+        "promptManagement": false,
+        "promptOptimization": false,
+        "promptRouting": false,
+        "modelEvaluation": false,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": null,
@@ -2603,7 +3015,8 @@
         "promptManagement": false,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": null,
@@ -2622,7 +3035,8 @@
         "promptManagement": false,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": null,
@@ -2660,7 +3074,8 @@
         "promptManagement": false,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": null,
@@ -2680,12 +3095,14 @@
         "promptManagement": false,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": false
       },
       "mantle": {
         "clientToolCalling": true,
         "serverToolCalling": false,
-        "projects": true
+        "projects": true,
+        "unknown:watermarking": false
       },
       "promptCaching": null,
       "computerUse": null
@@ -2704,7 +3121,8 @@
         "promptManagement": false,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": null,
@@ -2724,7 +3142,8 @@
         "promptManagement": false,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": false
+        "modelEvaluation": false,
+        "unknown:watermarking": false
       },
       "mantle": null,
       "promptCaching": null,
@@ -2739,20 +3158,25 @@
         "serverToolCalling": false,
         "reasoning": true,
         "countTokens": false,
+        "guardrails": true,
         "promptRouting": false,
         "applicationInferenceProfiles": true,
         "invocationLogs": true,
-        "projectsDefaultOnly": true
+        "projectsDefaultOnly": true,
+        "unknown:reasoning-summaries-responses-converse-and-conversestream-apis-yes": true,
+        "unknown:watermarking": true
       },
       "mantle": {
-        "streaming": true,
         "implicitPromptCaching": true,
-        "structuredOutputs": true,
         "clientToolCalling": true,
         "reasoning": true,
-        "abuseDetection": true,
         "applicationInferenceProfiles": false,
-        "projects": true
+        "projects": true,
+        "unknown:abuse-detection-yes": true,
+        "unknown:reasoning-summaries-responses-api-yes": true,
+        "unknown:response-streaming-yes": true,
+        "unknown:structured-outputs-yes": true,
+        "unknown:watermarking": true
       },
       "promptCaching": null,
       "computerUse": null
@@ -2771,12 +3195,14 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": false
       },
       "mantle": {
         "clientToolCalling": true,
         "serverToolCalling": false,
-        "projects": true
+        "projects": true,
+        "unknown:watermarking": false
       },
       "promptCaching": null,
       "computerUse": null
@@ -2795,12 +3221,14 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": false
       },
       "mantle": {
         "clientToolCalling": true,
         "serverToolCalling": false,
-        "projects": true
+        "projects": true,
+        "unknown:watermarking": false
       },
       "promptCaching": null,
       "computerUse": null
@@ -2819,12 +3247,14 @@
         "promptManagement": true,
         "promptOptimization": false,
         "promptRouting": false,
-        "modelEvaluation": true
+        "modelEvaluation": true,
+        "unknown:watermarking": false
       },
       "mantle": {
         "clientToolCalling": true,
         "serverToolCalling": false,
-        "projects": true
+        "projects": true,
+        "unknown:watermarking": false
       },
       "promptCaching": null,
       "computerUse": null
@@ -2832,8 +3262,33 @@
   },
   "unmatchedCards": [
     {
+      "card": "model-card-amazon-ergo-1-0.html",
+      "modelId": "amazon.ergo-1.0",
+      "reason": "not-found"
+    },
+    {
+      "card": "model-card-amazon-nova-2-5-sonic.html",
+      "modelId": "amazon.nova-2-5-sonic",
+      "reason": "not-found"
+    },
+    {
+      "card": "model-card-anthropic-claude-fable-5-2.html",
+      "modelId": "anthropic.claude-fable-5-2",
+      "reason": "not-found"
+    },
+    {
+      "card": "model-card-anthropic-claude-haiku-5-5.html",
+      "modelId": "anthropic.claude-haiku-5-5",
+      "reason": "not-found"
+    },
+    {
       "card": "model-card-anthropic-claude-mythos-5-1.html",
       "modelId": "anthropic.claude-mythos-5-1",
+      "reason": "not-found"
+    },
+    {
+      "card": "model-card-anthropic-claude-mythos-5-2.html",
+      "modelId": "anthropic.claude-mythos-5-2",
       "reason": "not-found"
     },
     {
@@ -2902,23 +3357,53 @@
       "reason": "not-found"
     },
     {
+      "card": "model-card-moonshot-ai-kimi-k3-1-highspeed.html",
+      "modelId": "moonshotai.kimi-k3.1",
+      "reason": "not-found"
+    },
+    {
       "card": "model-card-openai-gpt-54.html",
-      "modelId": null,
-      "reason": "no-runtime-id"
+      "modelId": "openai.gpt-5.4",
+      "reason": "not-found"
     },
     {
       "card": "model-card-openai-gpt-55.html",
-      "modelId": null,
-      "reason": "no-runtime-id"
+      "modelId": "openai.gpt-5.5",
+      "reason": "not-found"
     },
     {
       "card": "model-card-openai-gpt-56-cyber.html",
-      "modelId": null,
-      "reason": "no-runtime-id"
+      "modelId": "openai.gpt-5.6-cyber",
+      "reason": "not-found"
     },
     {
       "card": "model-card-openai-gpt-6-1-sol.html",
       "modelId": "openai.gpt-6.1-sol",
+      "reason": "not-found"
+    },
+    {
+      "card": "model-card-openai-gpt-6-1-terra.html",
+      "modelId": "openai.gpt-6.1-terra",
+      "reason": "not-found"
+    },
+    {
+      "card": "model-card-openai-gpt-6-2-astra.html",
+      "modelId": "openai.gpt-6.2-astra",
+      "reason": "not-found"
+    },
+    {
+      "card": "model-card-openai-gpt-6-2-sol.html",
+      "modelId": "openai.gpt-6.2-sol",
+      "reason": "not-found"
+    },
+    {
+      "card": "model-card-openai-gpt-6-3-astra.html",
+      "modelId": "openai.gpt-6.3-astra",
+      "reason": "not-found"
+    },
+    {
+      "card": "model-card-openai-gpt-6-cyber.html",
+      "modelId": "openai.gpt-6-cyber",
       "reason": "not-found"
     },
     {
@@ -2933,8 +3418,23 @@
     },
     {
       "card": "model-card-openai-gpt-daybreak-blue-56-sol.html",
-      "modelId": null,
-      "reason": "no-runtime-id"
+      "modelId": "openai.gpt-daybreak-blue-5.6-sol",
+      "reason": "not-found"
+    },
+    {
+      "card": "model-card-openai-gpt-daybreak-blue-6-luna.html",
+      "modelId": "openai.gpt-daybreak-blue-6-luna",
+      "reason": "not-found"
+    },
+    {
+      "card": "model-card-openai-gpt-daybreak-blue-6-sol.html",
+      "modelId": "openai.gpt-daybreak-blue-6-sol",
+      "reason": "not-found"
+    },
+    {
+      "card": "model-card-twelvelabs-pegasus-v1-5.html",
+      "modelId": "twelvelabs.pegasus-1-5-v1:0",
+      "reason": "not-found"
     },
     {
       "card": "model-card-xai-grok-4-3.html",
@@ -2950,7 +3450,32 @@
       "card": "model-card-zai-glm-5-3.html",
       "modelId": "zai.glm-5.3",
       "reason": "not-found"
+    },
+    {
+      "card": "model-card-zai-glm-5-4.html",
+      "modelId": "zai.glm-5.4",
+      "reason": "not-found"
     }
   ],
-  "unknownFeatures": []
+  "unknownFeatures": [
+    "Abuse detection — Yes",
+    "Amazon Bedrock Guardrails",
+    "Asynchronous tool calling — Yes",
+    "Batch inference",
+    "Client-side tool use",
+    "Explicit prompt caching",
+    "Implicit prompt caching",
+    "Prompt caching",
+    "Reasoning Summaries",
+    "Reasoning Summaries (Responses API) — Yes",
+    "Reasoning Summaries (Responses, Converse, and ConverseStream APIs) — Yes",
+    "Response streaming — Yes",
+    "Structured outputs — Yes",
+    "Summarized reasoning — Yes",
+    "System prompts — Yes",
+    "Tool use (function calling) — Yes",
+    "Watermarking",
+    "Web Search",
+    "Web-search (server-side tool)"
+  ]
 }
